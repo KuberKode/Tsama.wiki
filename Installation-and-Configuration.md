@@ -1,9 +1,26 @@
-The following are required for tsama to work properly:
+The following are required for Tsama to work properly:
 
 * PHP (preferably v8+ but should work on older versions as well)
 * Apache configured with .htaccess ( AllowOverride All )
 * mod_headers and mod_rewrite enabled for Apache.
 * A Database like MariaDB (MySql). Install server and client with secure installation
+
+# Example VirtualHost Apache config
+```
+<VirtualHost *:80>
+        ServerName tsama.local
+        ServerAdmin webmaster@localhost
+        DocumentRoot /var/www/html/tsama.local/Tsama/src/php
+
+        ErrorLog ${APACHE_LOG_DIR}/tsama.local-error.log
+        CustomLog ${APACHE_LOG_DIR}/tsama.local-access.log combined
+        <Directory /var/www/html/tsama.local/Tsama/src/php>
+            Options Indexes FollowSymLinks MultiViews
+            AllowOverride All
+            Require all granted
+        </Directory>
+</VirtualHost>
+```
 
 # How to enable mod_headers and mod_rewrite
 
@@ -52,3 +69,4 @@ Modify `.htaccess` and set `RewriteBase` to your base directory. E.g.
 or
 
 `RewriteBase / mostly for domains`
+

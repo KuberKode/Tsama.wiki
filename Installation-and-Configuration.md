@@ -68,5 +68,5 @@ Modify `.htaccess` and set `RewriteBase` to your base directory. E.g.
 
 or
 
-`RewriteBase / mostly for domains`
+`RewriteBase /` mostly for domains
 

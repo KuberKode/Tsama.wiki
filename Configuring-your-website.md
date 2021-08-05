@@ -50,3 +50,19 @@ Whether Tsama should show debug information. This should be FALSE in production.
 `$_WEB_CONFIG['MAINTENANCE_MODE'] = FALSE;`
 
 Whether your website is in maintenance mode. Tsama will then show the Maintenance page from the library catalog.
+
+# Accessing the configs via code
+
+Tsame have a static method that will allow access to these configs. Example code:
+
+```
+//Use Tsama namespace
+namespace Tsama;
+
+//Get the $_WEB_CONFIG
+$siteConf = Server::GetWebsiteConfig();
+
+//Get the LOGO_SVG config
+$svgLogoIcon = $siteConf['LOGO_SVG'];
+```
+**NEXT** &raquo; [Predefined constants and global variables](https://github.com/KuberKode/Tsama/wiki/predefined-constants-and-global-variables) &laquo;

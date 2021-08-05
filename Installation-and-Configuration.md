@@ -70,3 +70,7 @@ or
 
 `RewriteBase /` mostly for domains
 
+
+
+**NEXT** &raquo; [Configuring your website](https://github.com/KuberKode/Tsama/wiki/configuring-your-website) &laquo;
+

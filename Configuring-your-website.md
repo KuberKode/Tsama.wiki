@@ -43,6 +43,10 @@ The default layout for your site. You can customize this if required. [See our e
 
 The default language of your website.
 
+`$_WEB_CONFIG['ARTICLE'] = 'carousel';`
+
+An optional config that overrides the default article to show. Comment out to show the article called default.
+
 `$_WEB_CONFIG['DEBUG'] = TRUE;`
 
 Whether Tsama should show debug information. This should be FALSE in production.

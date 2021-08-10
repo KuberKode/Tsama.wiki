@@ -46,4 +46,14 @@ Lastly you can add your the file where most of you code will reside. You must na
 
 In this page you will add your output code for the page. This can be `php` and `HTML` and is specific to the scope of your page and your content.
 
+# Accessing your page
+
+In order to access your page you simply add `/page/page-key` or `/page-key` (Because the page service is always the default service this will work as well)
+
+Example: If you have a page key of `my-awesome-page` you will add `/page/my-awesome-page` to access your page. You can also use `/my-awesome-page`. 
+
+As an url it will look as follows: `http://tsama.local/page/my-awesome-page`
+
+There is an easier way though to create links to your pages and that is through Tsama's Nav service.
+
 **NEXT** &raquo; [Adding Navigation](https://github.com/KuberKode/Tsama/wiki/adding-navigation) &laquo;

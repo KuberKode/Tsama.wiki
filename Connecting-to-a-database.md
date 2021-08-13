@@ -10,7 +10,7 @@ $_DB_CONFIG['Host'] = 'localhost';
 $_DB_CONFIG['Username'] = 'Username';
 $_DB_CONFIG['Password'] = 'Password';
 $_DB_CONFIG['Name'] = 'Database_Name';
-$_DB_CONFIG['PORT'] = '';
+$_DB_CONFIG['Port'] = '';
 $_DB_CONFIG['Version'] = '0.1';
 ?>
 ```
@@ -35,7 +35,7 @@ $_DB_CONFIG['Name'] = 'Database_Name';
 
 Specify the database name
 
-`$_DB_CONFIG['PORT'] = '3333';`
+`$_DB_CONFIG['Port'] = '3333';`
 
 Optionally specify a port. If set Tsama will use this port to connect else it will not specify a port and PDO will use the default port.
 

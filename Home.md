@@ -1,8 +1,8 @@
 Welcome to the Tsama wiki!
 
-Tsama is a lightweight php framework which you can use to manage your website content. By default we currently make use of [Bootstrap v5.1.0](https://getbootstrap.com) in order to accelerate front-end HTML5, CSS3 and JavaScript development.
+Tsama is a lightweight php framework which you can use to manage your website content. By default we currently make use of [Bootstrap v5.1.2](https://getbootstrap.com) in order to accelerate front-end HTML5, CSS3 and JavaScript development.
 
-[Popper v2.9.3](https://popper.js.org) is also available and can be enabled in the default theme config file `theme.conf.php`
+[Popper v2.10.2](https://popper.js.org) is also available and can be enabled in the default theme config file `theme.conf.php`
 
 Our framework, however, is flexible enough to allow you to use any front-end toolkit you prefer within a Page's Themes and Layouts and it can even be changed site wide.
 

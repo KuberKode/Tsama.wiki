@@ -124,6 +124,16 @@ $themeConf = Server::GetThemeConfig("BOOTSTRAP_MODE");
 $themeConf = $dbConf ["BOOTSTRAP_MODE"];
 ```
 
+## Server::GetTsamaVersion( )
+Returns the Tsama version from $_TSAMA_VERSION
+
+Example:
+
+```
+$version = Server::GetTsamaVersion();
+
+```
+
 _This is Tsama specific_
 
 **NEXT** &raquo; [Adding content](https://github.com/KuberKode/Tsama/wiki/adding-content) &laquo;
